@@ -1079,7 +1079,7 @@ export default function App() {
             </p>
             <div style={{ display: "flex", flexDirection: "column", gap: 20 }}>
               {[
-                { icon: "📍", label: "Lokalizacja", value: "Rypin i okolice" },
+                { icon: "📍", label: "Lokalizacja", value: "ul. Lipowa 4, 87-500 Rypin" },
                 { icon: "📞", label: "Telefon", value: "725-514-482", href: "tel:+48725514482" },
                 { icon: "✉️", label: "E-mail", value: "mediacje.ugoda@wp.pl", href: "mailto:mediacje.ugoda@wp.pl" },
               ].map((c, i) => (
@@ -1393,7 +1393,7 @@ export default function App() {
                 body: (
                   <div style={{ fontSize: "0.88rem", color: "#5a6e8a", lineHeight: 1.75, fontWeight: 300 }}>
                     <div style={{ marginBottom: 6 }}><span style={{ color: "#0d1e3d", fontWeight: 500 }}>Administrator:</span> Gabinet Psychologiczny Anna Kulka Psycholog – Mediator</div>
-                    <div style={{ marginBottom: 6 }}><span style={{ color: "#0d1e3d", fontWeight: 500 }}>Adres:</span> ul. Polna 5, 87-500 Rypin</div>
+                    <div style={{ marginBottom: 6 }}><span style={{ color: "#0d1e3d", fontWeight: 500 }}>Adres:</span> ul. Lipowa 4, 87-500 Rypin</div>
                     <div style={{ marginBottom: 6 }}><span style={{ color: "#0d1e3d", fontWeight: 500 }}>E-mail:</span> mediacje.ugoda@wp.pl</div>
                     <div><span style={{ color: "#0d1e3d", fontWeight: 500 }}>Telefon:</span> +48 725 514 482</div>
                   </div>
